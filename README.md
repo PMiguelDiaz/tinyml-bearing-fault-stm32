@@ -198,7 +198,7 @@ log in `results/` and `docs/` are the originals.
 ## Author
 
 **Paulo Miguel T. Diaz** · M.S. ECE, University of Washington Tacoma
-<!-- TODO: add contact, e.g. https://www.linkedin.com/in/<you>  ·  https://github.com/<you> -->
+[GitHub @PMiguelDiaz](https://github.com/PMiguelDiaz)
 
 ## License
 
