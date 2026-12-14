@@ -1,0 +1,51 @@
+# --- Dataset & generated data (download with data/download_cwru.py) ---
+data/cwru_raw/
+data/*.npy
+data/*.csv
+*.mat
+embedded_export/
+
+# --- Trained models (regenerate with training/*.py) ---
+models/*
+!models/README.md
+
+# --- Generated plots / intermediate results (keep the committed metrics) ---
+results/*.png
+results/grid_search_*.csv
+results/per_fault_detection.csv
+results/feature_importance.csv
+
+# --- Python / Jupyter ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# --- STM32CubeIDE / CubeMX / build outputs ---
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.o
+*.d
+*.su
+*.cyclo
+.metadata/
+.settings/
+.mxproject
+*.launch
+Middlewares/
+Drivers/
+X-CUBE-AI/
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

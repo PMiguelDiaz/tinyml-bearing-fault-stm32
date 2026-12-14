@@ -1,0 +1,76 @@
+TEMPLATE - initialization
+INA219 cal readback = 4096 (expect 4096)
+--- IDLE power (MCU not inferring) ---
+  Vbus=3300 mV  I=-48.9 mA  P=160 mW
+  Vbus=3300 mV  I=-48.9 mA  P=160 mW
+  Vbus=3300 mV  I=-48.8 mA  P=160 mW
+  Vbus=3300 mV  I=-48.8 mA  P=160 mW
+  Vbus=3300 mV  I=-49.1 mA  P=160 mW
+  Vbus=3300 mV  I=-48.9 mA  P=160 mW
+  Vbus=3300 mV  I=-49.0 mA  P=160 mW
+  Vbus=3300 mV  I=-49.4 mA  P=164 mW
+  Vbus=3300 mV  I=-49.2 mA  P=164 mW
+  Vbus=3300 mV  I=-49.1 mA  P=160 mW
+IDLE avg: Vbus=3300 mV  I=-49.0 mA  P=160 mW
+
+--- ACTIVE power (continuous inference) ---
+ACTIVE: Vbus=3300 mV  I=-53.9 mA  P=176 mW
+Latency: 1519754 cycles/inf = 8443.077 us  (@ 180 MHz)
+Throughput: 60 inferences in 500 ms
+TEMPLATE - run - main loop
+[ 1/51] Normal     raw=  24  score=0.5938  decision=NORMAL   desktop=  24  MATCH
+[ 2/51] Normal     raw=  22  score=0.5859  decision=NORMAL   desktop=  22  MATCH
+[ 3/51] Normal     raw=  22  score=0.5859  decision=NORMAL   desktop=  22  MATCH
+[ 4/51] Normal     raw=  23  score=0.5898  decision=NORMAL   desktop=  23  MATCH
+[ 5/51] Normal     raw=  22  score=0.5859  decision=NORMAL   desktop=  22  MATCH
+[ 6/51] Normal     raw=  22  score=0.5859  decision=NORMAL   desktop=  22  MATCH
+[ 7/51] Normal     raw=  23  score=0.5898  decision=NORMAL   desktop=  23  MATCH
+[ 8/51] Normal     raw=  22  score=0.5859  decision=NORMAL   desktop=  22  MATCH
+[ 9/51] Normal     raw=  22  score=0.5859  decision=NORMAL   desktop=  22  MATCH
+[10/51] Normal     raw=  23  score=0.5898  decision=NORMAL   desktop=  23  MATCH
+[11/51] Normal     raw=  24  score=0.5938  decision=NORMAL   desktop=  24  MATCH
+[12/51] Normal     raw=  22  score=0.5859  decision=NORMAL   desktop=  22  MATCH
+[13/51] Normal     raw=  22  score=0.5859  decision=NORMAL   desktop=  22  MATCH
+[14/51] Normal     raw=  23  score=0.5898  decision=NORMAL   desktop=  23  MATCH
+[15/51] Normal     raw=  23  score=0.5898  decision=NORMAL   desktop=  23  MATCH
+[16/51] B007       raw=  55  score=0.7148  decision=ANOMALY  desktop=  55  MATCH
+[17/51] B007       raw=  53  score=0.7070  decision=ANOMALY  desktop=  53  MATCH
+[18/51] B007       raw=  54  score=0.7109  decision=ANOMALY  desktop=  54  MATCH
+[19/51] B007       raw=  54  score=0.7109  decision=ANOMALY  desktop=  54  MATCH
+[20/51] B014       raw=  88  score=0.8438  decision=ANOMALY  desktop=  88  MATCH
+[21/51] B014       raw=  64  score=0.7500  decision=ANOMALY  desktop=  64  MATCH
+[22/51] B014       raw=  77  score=0.8008  decision=ANOMALY  desktop=  77  MATCH
+[23/51] B014       raw=  40  score=0.6563  decision=ANOMALY  desktop=  40  MATCH
+[24/51] B021       raw=  52  score=0.7031  decision=ANOMALY  desktop=  52  MATCH
+[25/51] B021       raw=  58  score=0.7266  decision=ANOMALY  desktop=  58  MATCH
+[26/51] B021       raw=  47  score=0.6836  decision=ANOMALY  desktop=  47  MATCH
+[27/51] B021       raw=  48  score=0.6875  decision=ANOMALY  desktop=  48  MATCH
+[28/51] IR007      raw= 106  score=0.9141  decision=ANOMALY  desktop= 106  MATCH
+[29/51] IR007      raw= 106  score=0.9141  decision=ANOMALY  desktop= 106  MATCH
+[30/51] IR007      raw= 109  score=0.9258  decision=ANOMALY  desktop= 109  MATCH
+[31/51] IR007      raw= 106  score=0.9141  decision=ANOMALY  desktop= 106  MATCH
+[32/51] IR014      raw=  84  score=0.8281  decision=ANOMALY  desktop=  84  MATCH
+[33/51] IR014      raw=  84  score=0.8281  decision=ANOMALY  desktop=  84  MATCH
+[34/51] IR014      raw=  87  score=0.8398  decision=ANOMALY  desktop=  87  MATCH
+[35/51] IR014      raw=  82  score=0.8203  decision=ANOMALY  desktop=  82  MATCH
+[36/51] IR021      raw= 120  score=0.9688  decision=ANOMALY  desktop= 120  MATCH
+[37/51] IR021      raw= 123  score=0.9805  decision=ANOMALY  desktop= 123  MATCH
+[38/51] IR021      raw= 122  score=0.9766  decision=ANOMALY  desktop= 122  MATCH
+[39/51] IR021      raw= 118  score=0.9609  decision=ANOMALY  desktop= 118  MATCH
+[40/51] OR007      raw= 125  score=0.9883  decision=ANOMALY  desktop= 125  MATCH
+[41/51] OR007      raw= 123  score=0.9805  decision=ANOMALY  desktop= 123  MATCH
+[42/51] OR007      raw= 125  score=0.9883  decision=ANOMALY  desktop= 125  MATCH
+[43/51] OR007      raw= 126  score=0.9922  decision=ANOMALY  desktop= 126  MATCH
+[44/51] OR014      raw=  42  score=0.6641  decision=ANOMALY  desktop=  42  MATCH
+[45/51] OR014      raw=  43  score=0.6680  decision=ANOMALY  desktop=  43  MATCH
+[46/51] OR014      raw=  47  score=0.6836  decision=ANOMALY  desktop=  47  MATCH
+[47/51] OR014      raw=  42  score=0.6641  decision=ANOMALY  desktop=  42  MATCH
+[48/51] OR021      raw= 124  score=0.9844  decision=ANOMALY  desktop= 124  MATCH
+[49/51] OR021      raw= 124  score=0.9844  decision=ANOMALY  desktop= 124  MATCH
+[50/51] OR021      raw= 118  score=0.9609  decision=ANOMALY  desktop= 118  MATCH
+[51/51] OR021      raw= 125  score=0.9883  decision=ANOMALY  desktop= 125  MATCH
+
+DONE - 51/51 windows: 51 matches, 0 mismatches
+Confusion: TP=36 TN=15 FP=0 FN=0   accuracy=51/51
+Validation complete - halting.
+

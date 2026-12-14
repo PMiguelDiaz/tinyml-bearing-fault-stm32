@@ -1,0 +1,26 @@
+{
+  "model": "autoencoder_1d_conv",
+  "threshold": 1.1356825481351274,
+  "latent_dim": 16,
+  "f1": 1.0,
+  "roc_auc": 1.0,
+  "pr_auc": 1.0,
+  "far": 0.0,
+  "per_fault_detection_rate": {
+    "B007": 1.0,
+    "B014": 1.0,
+    "B021": 1.0,
+    "IR007": 1.0,
+    "IR014": 1.0,
+    "IR021": 1.0,
+    "OR007": 1.0,
+    "OR014": 1.0,
+    "OR021": 1.0
+  },
+  "size_kb": 1970.84375,
+  "training": {
+    "epochs_run": 71,
+    "final_train_loss": 0.22912777960300446,
+    "final_val_loss": 0.4416467249393463
+  }
+}

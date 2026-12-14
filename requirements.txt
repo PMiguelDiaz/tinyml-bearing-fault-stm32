@@ -1,0 +1,11 @@
+# Host-side training / evaluation environment.
+# Original runs used Python 3.10 (Miniconda env), TensorFlow 2.21.0 (CPU-only on Windows).
+# Exact versions of the other packages were not recorded; these are lower bounds.
+tensorflow==2.21.0
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+joblib
+jupyter
